@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate QR Code</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Generate QR Code</h1>
+        <form id="employeeForm" enctype="multipart/form-data">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="file">Upload Image:</label>
+            <input type="file" id="file" name="file" required>
+
+            <button type="button" id="generateQr">Generate QR Code</button>
+        </form>
+    </div>
+    <div id="qrCode"></div>
+    <div class="btn"><button  onclick="downloade()" id="btn2">downloade</button></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>

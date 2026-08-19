@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Play Audio</title>
+</head>
+<body>
+  <h1>Play Audio with a Button</h1>
+  
+  <!-- Audio element -->
+  <audio id="audioPlayer" autoplay>
+    <source src="mixkit-quick-win-video-game-notification-269.mp3" type="audio/mpeg">
+    <source src="audio-file.ogg" type="audio/ogg">
+    Your browser does not support the audio element.
+  </audio>
+  
+  <!-- Play button -->
+  <button id="playButton">Play Audio</button>
+
+  <script>
+    // Get references to the audio player and button
+    const audioPlayer = document.getElementById('audioPlayer');
+    const playButton = document.getElementById('playButton');
+
+    // Add an event listener to the button
+    playButton.addEventListener('click', () => {
+      // Play the audio
+      audioPlayer.play()
+        .then(() => {
+          console.log('Audio started playing');
+        })
+        .catch(error => {
+          console.error('Error playing audio:', error);
+        });
+    });
+  </script>
+</body>
+</html>
